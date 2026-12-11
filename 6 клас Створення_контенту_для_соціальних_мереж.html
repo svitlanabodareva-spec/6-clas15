@@ -1,0 +1,2706 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="riso">
+  <title>Публікації для соцмереж: твій цифровий образ — Тренажер 7 клас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Riso) */
+      --background: #f7f3ea;
+      --surface-container-low: #ffffff;
+      --surface-container: #efe8d8;
+      --surface-container-high: #fff8b3;
+
+      /* Ink */
+      --on-surface: #1d2a5a;
+      --on-surface-variant: #3d4775;
+
+      /* Rules */
+      --outline: #1d2a5a;
+      --outline-variant: #c3c6d9;
+
+      /* Accents */
+      --primary: #006aa8;
+      --on-primary: #ffffff;
+      --primary-container: #ffe800;
+      --on-primary-container: #1d2a5a;
+      --secondary: #ff52b4;
+      --tertiary: #d00074;
+      --error: #c0262d;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #0078bf;
+      --data-2: #d00074;
+      --data-3: #1d2a5a;
+      --data-4: #d9531e;
+      --data-context: #b4b8cc;
+
+      /* Fonts (Cyrillic-first) */
+      --font-headline: 'Montserrat', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-label: 'IBM Plex Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.5rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --misregister: 3px 2px 0 rgb(255 82 180 / 0.85);
+      --ink-border: 2px solid var(--outline);
+      --offset-pink: 5px 5px 0 var(--secondary);
+      --offset-blue: 5px 5px 0 var(--primary);
+      --offset-sm: 3px 3px 0 var(--primary);
+      --offset-sm-pink: 3px 3px 0 var(--secondary);
+      --offset-press: 1px 1px 0 var(--primary);
+      --halftone: radial-gradient(rgb(29 42 90 / 0.07) 1px, transparent 1.2px);
+      --halftone-size: 6px 6px;
+
+      /* Semantic */
+      --positive: #0d6e43;
+      --positive-bg: #e2f4eb;
+      --warning: #9a4206;
+      --warning-bg: #fef3c7;
+      --error-bg: #fde8e9;
+      --info-bg: #e6f2fa;
+      --focus: var(--primary);
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2rem, 1.35rem + 3vw, 3.5rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem);
+      --subhead-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.4rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      background-image: var(--halftone);
+      background-size: var(--halftone-size);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Riso Typography */
+    .misregister {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.04;
+      color: var(--primary);
+      text-shadow: var(--misregister);
+      margin: 0;
+    }
+
+    h1.misregister {
+      font-size: var(--display-size);
+    }
+
+    h2.misregister {
+      font-size: var(--headline-size);
+    }
+
+    h3 {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-sm) 0;
+    }
+
+    p {
+      margin: 0 0 var(--space-md) 0;
+      max-width: 65ch;
+    }
+
+    .stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: var(--primary);
+      color: var(--on-primary);
+      border-radius: var(--rounded-full);
+      padding: var(--space-xs) var(--space-md);
+      line-height: 1.3;
+    }
+
+    .stamp-yellow {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border: var(--ink-border);
+    }
+
+    .stamp-outline {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--ink-border);
+    }
+
+    .highlight-flood {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: 0.1em 0.35em;
+      font-weight: 600;
+      border-radius: var(--rounded);
+    }
+
+    /* Ink Blocks */
+    .ink-block {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      padding: var(--space-lg);
+    }
+
+    .ink-block-blue {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+    }
+
+    .ink-block-yellow {
+      background: var(--surface-container-high);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+    }
+
+    .ink-recessed {
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded);
+      border: var(--ink-border);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out),
+                  background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .btn-primary {
+      background: var(--secondary);
+      color: var(--on-surface);
+      box-shadow: var(--offset-sm);
+    }
+    .btn-primary:hover:not(:disabled) {
+      transform: translate(1px, 1px);
+      box-shadow: var(--offset-press);
+    }
+
+    .btn-secondary {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: var(--offset-sm);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      transform: translate(1px, 1px);
+      box-shadow: var(--offset-press);
+    }
+
+    .btn-blue {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--offset-sm-pink);
+    }
+    .btn-blue:hover:not(:disabled) {
+      transform: translate(1px, 1px);
+      box-shadow: var(--offset-press);
+    }
+
+    .btn-ghost {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+
+    .btn[aria-pressed="true"],
+    .btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--offset-press);
+      transform: translate(1px, 1px);
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    /* Header & Progress Bar */
+    .hero-header {
+      display: grid;
+      gap: var(--space-lg);
+      border-bottom: 2px solid var(--outline);
+      padding-bottom: var(--space-xl);
+    }
+
+    .hero-top-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .hero-lede {
+      font-size: var(--subhead-size);
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .progress-strip {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: center;
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .progress-stats {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-lg);
+    }
+
+    .stat-figure {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .stat-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--on-surface-variant);
+    }
+
+    .stat-value {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: 1.5rem;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+
+    .progress-track {
+      flex: 1 1 200px;
+      height: 16px;
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    .nav-anchors {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      text-decoration: none;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  transform var(--dur-micro) var(--ease-out);
+    }
+
+    .nav-pill:hover {
+      background: var(--primary-container);
+      transform: translateY(-1px);
+    }
+
+    .nav-pill.done {
+      background: var(--positive-bg);
+      color: var(--positive);
+    }
+
+    /* Section Layout */
+    .trainer-section {
+      display: grid;
+      gap: var(--space-lg);
+      padding-top: var(--space-md);
+      padding-bottom: var(--space-xl);
+      border-bottom: 2px solid var(--outline);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    .section-title-group {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .section-sub {
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+      margin: 0;
+    }
+
+    /* Grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .two-col-equal {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    /* Intro Concept Cards */
+    .concept-tile {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      box-shadow: var(--offset-sm);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .concept-tile:nth-child(even) {
+      background: var(--surface-container-high);
+      box-shadow: var(--offset-sm-pink);
+    }
+
+    .concept-code {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--tertiary);
+      text-transform: uppercase;
+    }
+
+    /* Social Post Mockup */
+    .social-post {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      overflow: hidden;
+    }
+
+    .social-post-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--surface-container);
+      border-bottom: var(--ink-border);
+    }
+
+    .social-author {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .avatar-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--rounded-full);
+      background: var(--primary);
+      color: var(--on-primary);
+      border: var(--ink-border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .social-handle {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--on-surface);
+    }
+
+    .social-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .social-post-body {
+      padding: var(--space-lg);
+      white-space: pre-line;
+      font-size: var(--body-size);
+      line-height: 1.65;
+    }
+
+    .social-post-tags {
+      padding: 0 var(--space-lg) var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+
+    .hashtag-chip {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .social-post-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: var(--space-sm) var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .social-actions-row {
+      display: flex;
+      gap: var(--space-md);
+      align-items: center;
+    }
+
+    /* Digital Image Meter Bars (Overprint Riso) */
+    .meter-list {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .meter-item {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .meter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+
+    .meter-name {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+    }
+
+    .meter-score {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--tertiary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meter-track {
+      height: 18px;
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .meter-bar {
+      height: 100%;
+      background: var(--data-1);
+      mix-blend-mode: multiply;
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    .meter-bar.series-2 { background: var(--data-2); }
+    .meter-bar.series-3 { background: var(--data-3); }
+    .meter-bar.series-4 { background: var(--data-4); }
+
+    .meter-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Tone Classifier Cards */
+    .classifier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .classifier-card {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      box-shadow: var(--offset-sm);
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+    }
+
+    .quote-sample {
+      background: var(--surface-container);
+      border-left: 4px solid var(--primary);
+      padding: var(--space-sm) var(--space-md);
+      font-weight: 600;
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+    }
+
+    .choice-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+
+    .choice-pill {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  transform var(--dur-micro) var(--ease-out);
+    }
+
+    .choice-pill:hover:not(:disabled) {
+      background: var(--primary-container);
+      transform: translateY(-1px);
+    }
+
+    .choice-pill.selected-correct {
+      background: var(--positive-bg);
+      color: var(--positive);
+      box-shadow: 0 0 0 2px var(--positive);
+    }
+
+    .choice-pill.selected-wrong {
+      background: var(--error-bg);
+      color: var(--error);
+      box-shadow: 0 0 0 2px var(--error);
+    }
+
+    /* Feedback Banners */
+    .feedback-box {
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--ink-border);
+      font-size: 0.925rem;
+      line-height: 1.5;
+      display: none;
+    }
+    .feedback-box.visible { display: block; }
+    .feedback-box.is-success {
+      background: var(--positive-bg);
+      color: var(--positive);
+    }
+    .feedback-box.is-error {
+      background: var(--error-bg);
+      color: var(--error);
+    }
+    .feedback-box.is-warning {
+      background: var(--warning-bg);
+      color: var(--warning);
+    }
+    .feedback-box.is-info {
+      background: var(--info-bg);
+      color: var(--on-surface);
+    }
+
+    /* Form Controls (Labels always above!) */
+    .field-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--on-surface);
+    }
+
+    .field-control {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      line-height: 1.5;
+    }
+
+    select.field-control {
+      padding-right: 2.25rem;
+    }
+
+    textarea.field-control {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .field-control:focus {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+      box-shadow: var(--offset-sm);
+    }
+
+    .check-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .check-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      font-size: 0.925rem;
+      font-weight: 600;
+    }
+
+    .check-chip input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Quality Matrix inside Builder */
+    .quality-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(130px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+
+    .quality-badge {
+      padding: var(--space-sm);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+    }
+
+    .quality-badge.ok {
+      background: var(--positive-bg);
+      color: var(--positive);
+    }
+
+    .quality-badge.warn {
+      background: var(--warning-bg);
+      color: var(--warning);
+    }
+
+    /* Detective Clickable Fragments */
+    .detective-post {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .suspect-flow {
+      line-height: 2.1;
+      font-size: 1.08rem;
+    }
+
+    .suspect-span {
+      display: inline;
+      padding: 0.2em 0.45em;
+      margin: 0 0.1em;
+      background: var(--surface-container-high);
+      border: 2px dashed var(--outline);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .suspect-span:hover {
+      background: var(--primary-container);
+    }
+
+    .suspect-span.is-selected {
+      background: var(--secondary);
+      border-style: solid;
+    }
+
+    .suspect-span.is-solved {
+      background: var(--positive-bg);
+      color: var(--positive);
+      border: 2px solid var(--positive);
+    }
+
+    .clue-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .clue-slot {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-sm);
+      align-items: center;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+    }
+
+    /* PAUZA Acronym Interactive Strip */
+    .pauza-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .pauza-btn {
+      min-height: 76px;
+      padding: var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out),
+                  background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .pauza-btn:hover {
+      background: var(--surface-container-high);
+      transform: translateY(-2px);
+    }
+
+    .pauza-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--offset-sm-pink);
+    }
+
+    .pauza-letter {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: 1.75rem;
+      line-height: 1;
+    }
+
+    .pauza-word {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    /* Safety Sorter */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .safety-item {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-sm);
+      align-content: space-between;
+    }
+
+    .safety-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-xs);
+    }
+
+    /* Quiz */
+    .quiz-card {
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .quiz-options {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .quiz-option {
+      width: 100%;
+      min-height: 48px;
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      font-size: var(--body-size);
+      line-height: 1.45;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .quiz-option:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+
+    .quiz-option.is-correct {
+      background: var(--positive-bg);
+      color: var(--positive);
+      box-shadow: 0 0 0 2px var(--positive);
+    }
+
+    .quiz-option.is-wrong {
+      background: var(--error-bg);
+      color: var(--error);
+      box-shadow: 0 0 0 2px var(--error);
+    }
+
+    .opt-letter {
+      font-family: var(--font-label);
+      font-weight: 700;
+      background: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: 2px 8px;
+      flex-shrink: 0;
+    }
+
+    /* Footer Sources */
+    .sources-footer {
+      padding: var(--space-lg) 0 var(--space-2xl);
+      display: grid;
+      gap: var(--space-sm);
+      color: var(--on-surface-variant);
+      font-size: 0.9rem;
+    }
+
+    /* Mobile & Container Adaptation */
+    @media (max-width: 820px) {
+      .two-col,
+      .two-col-equal {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .pauza-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .progress-strip {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .pauza-strip {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .clue-slot {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+
+    <!-- HERO HEADER -->
+    <header class="hero-header">
+      <div class="hero-top-meta">
+        <span class="stamp">Інформатика · 7 клас · Інтерактивний веб-тренажер</span>
+        <span class="stamp stamp-yellow">Думай · Пиши · Перевіряй</span>
+      </div>
+
+      <h1 class="misregister">Публікації для соцмереж: твій цифровий образ</h1>
+
+      <p class="hero-lede">
+        Кожен допис, коментар і навіть репост формує уявлення про тебе в мережі.
+        Виконай 5 практичних завдань, щоб навчитися керувати тоном тексту,
+        будувати переконливі пости, розпізнавати маніпуляції та берегти свою приватність.
+      </p>
+
+      <!-- Progress & Score Strip -->
+      <div class="progress-strip" role="region" aria-label="Прогрес проходження тренажера">
+        <div class="progress-stats">
+          <div class="stat-figure">
+            <span class="stat-label">Набрані бали</span>
+            <span class="stat-value" id="total-score">0 / 100</span>
+          </div>
+          <div class="stat-figure">
+            <span class="stat-label">Виконано модулів</span>
+            <span class="stat-value" id="modules-done">0 / 5</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="overall-progress-bar"></div>
+          </div>
+        </div>
+        <div class="check-row">
+          <button type="button" class="btn btn-ghost" id="btn-reset-all" onclick="handleResetProgress(this)">
+            <i data-lucide="rotate-ccw" width="16" height="16" aria-hidden="true"></i>
+            Скинути прогрес
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Jump Anchors (Scroll flow preserved) -->
+      <nav class="nav-anchors" aria-label="Швидкий перехід до модулів">
+        <a class="nav-pill" id="nav-m1" href="#lab-tone">1. Тон тексту</a>
+        <a class="nav-pill" id="nav-m2" href="#lab-builder">2. Конструктор допису</a>
+        <a class="nav-pill" id="nav-m3" href="#lab-detective">3. Редакторський детектив</a>
+        <a class="nav-pill" id="nav-m4" href="#lab-pauza">4. Чекліст «ПАУЗА»</a>
+        <a class="nav-pill" id="nav-m5" href="#lab-quiz">5. Підсумковий тест</a>
+      </nav>
+    </header>
+
+    <!-- PRE-TRAINING THEORY BRIDGE -->
+    <section aria-label="Ключові поняття теми">
+      <div class="card-grid">
+        <div class="concept-tile">
+          <span class="concept-code">Що це?</span>
+          <h3>Публікація в соцмережі</h3>
+          <p>Повідомлення для певної аудиторії онлайн: текст, фото, відео, аудіо або їх поєднання. Мета — <strong>інформувати, пояснювати, переконувати або об'єднувати</strong>.</p>
+        </div>
+        <div class="concept-tile">
+          <span class="concept-code">Роль тексту</span>
+          <h3>Цифровий образ</h3>
+          <p>Уявлення інших людей про тебе, яке складається з профілю, дописів, коментарів і способу спілкування. Текст працює на <strong>самовираження та цифровий бренд</strong>.</p>
+        </div>
+        <div class="concept-tile">
+          <span class="concept-code">Пам'ятай!</span>
+          <h3>Цифровий слід не зникає</h3>
+          <p>Навіть <span class="highlight-flood">видалений допис</span> міг залишитися у вигляді скриншота, копії або пересланого повідомлення. Пиши креативно, але відповідально.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MODULE 1: МОВНИЙ ЕКСПЕРИМЕНТ І ТОН ТЕКСТУ
+         ========================================================= -->
+    <section id="lab-tone" class="trainer-section" aria-labelledby="h-tone">
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="stamp">Модуль 1 · Мовний експеримент</span>
+          <h2 id="h-tone" class="misregister">Одна подія — різний цифровий образ</h2>
+          <p class="section-sub">
+            Важливо не лише <strong>про що</strong> ти пишеш, а й <strong>як саме</strong> ти це робиш.
+            Перемикай варіанти допису про шкільний конкурс і спостерігай, як змінюється враження про автора.
+          </p>
+        </div>
+        <span class="stamp stamp-outline" id="badge-m1">Завдання: 0 / 4</span>
+      </div>
+
+      <div class="two-col">
+        <!-- Interactive Post Switcher -->
+        <div style="display: grid; gap: var(--space-md);">
+          <div class="check-row" role="group" aria-label="Варіанти допису про шкільний конкурс">
+            <button type="button" class="btn btn-ghost is-active" id="tone-tab-1" onclick="selectToneExperiment(1)">
+              Допис 1: Сухо
+            </button>
+            <button type="button" class="btn btn-ghost" id="tone-tab-2" onclick="selectToneExperiment(2)">
+              Допис 2: Відповідально
+            </button>
+            <button type="button" class="btn btn-ghost" id="tone-tab-3" onclick="selectToneExperiment(3)">
+              Допис 3: Зверхньо
+            </button>
+          </div>
+
+          <article class="social-post" aria-live="polite">
+            <div class="social-post-head">
+              <div class="social-author">
+                <div class="avatar-badge">7А</div>
+                <div>
+                  <div class="social-handle">@school_lab</div>
+                  <div class="social-meta" id="exp-post-meta">Варіант 1 · Шкільний конкурс</div>
+                </div>
+              </div>
+              <span class="stamp stamp-yellow" id="exp-post-badge">Байдужість / поспіх</span>
+            </div>
+            <div class="social-post-body" id="exp-post-text">«Сьогодні був конкурс. Було нормально».</div>
+            <div class="social-post-tags" id="exp-post-tags"></div>
+            <div class="social-post-foot">
+              <div class="social-actions-row">
+                <span>Вподобань: <strong id="exp-likes">12</strong></span>
+                <span>Коментарів: <strong id="exp-comments">1</strong></span>
+              </div>
+              <span id="exp-reaction-note">Читачі проходять повз</span>
+            </div>
+          </article>
+
+          <div class="ink-recessed" id="exp-conclusion">
+            <strong>Висновок експерименту:</strong> Надто короткий і беземоційний текст без деталей справляє враження, ніби подія авторові нецікава.
+          </div>
+        </div>
+
+        <!-- Digital Face 4-Metric Chart -->
+        <div class="ink-block-blue" aria-live="polite">
+          <h3>Оцінка цифрового обличчя автора</h3>
+          <p class="section-sub" style="margin-bottom: var(--space-md);">
+            Чотири риси, за якими незнайома людина судить про твій профіль:
+          </p>
+          <div class="meter-list">
+            <div class="meter-item">
+              <div class="meter-head">
+                <span class="meter-name">Грамотність</span>
+                <span class="meter-score" id="m-gram-val">55%</span>
+              </div>
+              <div class="meter-track"><div class="meter-bar" id="m-gram-bar" style="width: 55%;"></div></div>
+              <p class="meter-note" id="m-gram-note">Формально без помилок, але речення занадто обірвані.</p>
+            </div>
+            <div class="meter-item">
+              <div class="meter-head">
+                <span class="meter-name">Цінності</span>
+                <span class="meter-score" id="m-val-val">30%</span>
+              </div>
+              <div class="meter-track"><div class="meter-bar series-2" id="m-val-bar" style="width: 30%;"></div></div>
+              <p class="meter-note" id="m-val-note">Не зрозуміло, що саме автор цінує та підтримує.</p>
+            </div>
+            <div class="meter-item">
+              <div class="meter-head">
+                <span class="meter-name">Ставлення (повага)</span>
+                <span class="meter-score" id="m-att-val">50%</span>
+              </div>
+              <div class="meter-track"><div class="meter-bar series-3" id="m-att-bar" style="width: 50%;"></div></div>
+              <p class="meter-note" id="m-att-note">Немає грубості, але й немає теплоти до команди чи читачів.</p>
+            </div>
+            <div class="meter-item">
+              <div class="meter-head">
+                <span class="meter-name">Надійність</span>
+                <span class="meter-score" id="m-rel-val">40%</span>
+              </div>
+              <div class="meter-track"><div class="meter-bar series-4" id="m-rel-bar" style="width: 40%;"></div></div>
+              <p class="meter-note" id="m-rel-note">Мало конкретних фактів — не ясно, що це за конкурс.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Practice Task 1B: Tone Classifier -->
+      <div style="margin-top: var(--space-sm);">
+        <h3>Практикум: розпізнай тон запрошення (+20 балів)</h3>
+        <p class="section-sub" style="margin-bottom: var(--space-md);">
+          Запитай себе: текст інформує й запрошує — чи тисне, соромить або наказує? Обери правильний тип тону для кожного прикладу.
+        </p>
+        <div class="classifier-grid" id="tone-classifier-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MODULE 2: КОНСТРУКТОР СИЛЬНОГО ДОПИСУ
+         ========================================================= -->
+    <section id="lab-builder" class="trainer-section" aria-labelledby="h-builder">
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="stamp">Модуль 2 · Конструктор публікації</span>
+          <h2 id="h-builder" class="misregister">Збери сильний допис з 4 елементів</h2>
+          <p class="section-sub">
+            Сильний допис не просто привертає увагу — він допомагає читачеві зрозуміти тебе й довіряти тобі.
+            Налаштуй кожен блок або впиши власний текст і перевір якість у реальному часі.
+          </p>
+        </div>
+        <span class="stamp stamp-outline" id="badge-m2">Оцінка конструктора: 0 / 20</span>
+      </div>
+
+      <div class="two-col">
+        <!-- Builder Controls -->
+        <div class="ink-block" style="display: grid; gap: var(--space-md);">
+          <div class="two-col-equal">
+            <div class="field-group">
+              <label class="field-label" for="bld-topic">Тема публікації</label>
+              <select class="field-control" id="bld-topic" onchange="applyBuilderPreset()">
+                <option value="eco">Шкільна екоініціатива (толока)</option>
+                <option value="scratch">Презентація проєкту у Scratch</option>
+                <option value="fair">Благодійний шкільний ярмарок</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="bld-goal">Мета й формат</label>
+              <select class="field-control" id="bld-goal" onchange="updateBuilderPreview()">
+                <option value="invite">Об'єднує (спільна справа)</option>
+                <option value="inform">Інформує (новина, оголошення)</option>
+                <option value="explain">Пояснює (порада, досвід)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="bld-hook">1. Зачіпка (перша фраза, яка зацікавить)</label>
+            <select class="field-control" id="bld-hook" onchange="updateBuilderPreview()"></select>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="bld-body">2. Зміст і факти (що, де, коли, хто — без води)</label>
+            <textarea class="field-control" id="bld-body" oninput="updateBuilderPreview()"></textarea>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="bld-cta">3. Дія (інтерактивний заклик або висновок)</label>
+            <select class="field-control" id="bld-cta" onchange="updateBuilderPreview()"></select>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">4. Деталі оформлення</span>
+            <div class="check-row">
+              <label class="check-chip">
+                <input type="checkbox" id="bld-paragraphs" checked onchange="updateBuilderPreview()">
+                Розділити на абзаци
+              </label>
+              <label class="check-chip">
+                <input type="checkbox" id="bld-emojis" checked onchange="updateBuilderPreview()">
+                1–2 доречні емодзі
+              </label>
+              <label class="check-chip">
+                <input type="checkbox" id="bld-hashtags" checked onchange="updateBuilderPreview()">
+                2–3 хештеги
+              </label>
+            </div>
+          </div>
+
+          <div class="check-row">
+            <button type="button" class="btn btn-primary" onclick="evaluateBuilderPost()">
+              <i data-lucide="check-circle-2" width="18" height="18" aria-hidden="true"></i>
+              Перевірити мій допис (+20 балів)
+            </button>
+            <button type="button" class="btn btn-ghost" onclick="exportBuiltPost()">
+              <i data-lucide="download" width="18" height="18" aria-hidden="true"></i>
+              Зберегти чернетку (.txt)
+            </button>
+          </div>
+
+          <div class="feedback-box" id="bld-feedback" aria-live="polite"></div>
+        </div>
+
+        <!-- Live Preview + 5 Signs of Good Post -->
+        <div style="display: grid; gap: var(--space-md);">
+          <article class="social-post" aria-live="polite">
+            <div class="social-post-head">
+              <div class="social-author">
+                <div class="avatar-badge">Я</div>
+                <div>
+                  <div class="social-handle">@tvii_digital_image</div>
+                  <div class="social-meta" id="bld-preview-meta">Попередній перегляд · Мета: Об'єднує</div>
+                </div>
+              </div>
+              <span class="stamp" id="bld-preview-type">Пост</span>
+            </div>
+            <div class="social-post-body" id="bld-preview-text"></div>
+            <div class="social-post-tags" id="bld-preview-tags"></div>
+            <div class="social-post-foot">
+              <span>Символів: <strong id="bld-char-count">0</strong></span>
+              <span>Читабельність: <strong id="bld-readability">Висока</strong></span>
+            </div>
+          </article>
+
+          <div class="ink-block-yellow">
+            <h3>П'ять ознак вдалого допису</h3>
+            <div class="quality-grid" id="bld-quality-grid">
+              <div class="quality-badge ok" id="q-content"><span>Змістовність</span><span>OK</span></div>
+              <div class="quality-badge ok" id="q-clarity"><span>Зрозумілість</span><span>OK</span></div>
+              <div class="quality-badge ok" id="q-sincere"><span>Щирість</span><span>OK</span></div>
+              <div class="quality-badge ok" id="q-literacy"><span>Грамотність</span><span>OK</span></div>
+              <div class="quality-badge ok" id="q-respect"><span>Повага</span><span>OK</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MODULE 3: РЕДАКТОРСЬКИЙ ДЕТЕКТИВ
+         ========================================================= -->
+    <section id="lab-detective" class="trainer-section" aria-labelledby="h-detective">
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="stamp">Модуль 3 · Редакторський детектив</span>
+          <h2 id="h-detective" class="misregister">Знайди слабкі місця та перепиши допис</h2>
+          <p class="section-sub">
+            Редагування — це суперсила автора: коротший і перевірений текст викликає довіру.
+            Натисни на <strong>усі 4 проблемні фрагменти</strong> у дописі нижче, а потім створи спокійну й правдиву версію.
+          </p>
+        </div>
+        <span class="stamp stamp-outline" id="badge-m3">Розслідування: 0 / 20</span>
+      </div>
+
+      <div class="two-col">
+        <!-- Interactive Click-the-Flaws Post -->
+        <div class="detective-post">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+            <span class="stamp stamp-yellow">Кейс №1 · Паніка у шкільному чаті</span>
+            <span class="stat-label" id="det-found-count">Знайдено: 0 з 4</span>
+          </div>
+
+          <div class="suspect-flow" aria-label="Підозрілий допис із помилками">
+            <button type="button" class="suspect-span" id="susp-pressure" onclick="inspectFlaw('pressure')">«ТЕРМІНОВО!!! … Перешли всім!</button>
+            <button type="button" class="suspect-span" id="susp-goal" onclick="inspectFlaw('goal')">У нашій школі точно скасують уроки!</button>
+            <button type="button" class="suspect-span" id="susp-source" onclick="inspectFlaw('source')">Мені сказав знайомий.</button>
+            <button type="button" class="suspect-span" id="susp-privacy" onclick="inspectFlaw('privacy')">Фото учнів додаю без дозволу. #сенсація»</button>
+          </div>
+
+          <div class="clue-list" id="det-clues" aria-live="polite">
+            <div class="clue-slot" id="clue-source">
+              <span><strong>1. Немає джерела</strong> — чутка подана як факт</span>
+              <span class="stamp stamp-outline" id="clue-status-source">Не знайдено</span>
+            </div>
+            <div class="clue-slot" id="clue-pressure">
+              <span><strong>2. Емоційний тиск</strong> — слово «терміново», капслок і вимога переслати</span>
+              <span class="stamp stamp-outline" id="clue-status-pressure">Не знайдено</span>
+            </div>
+            <div class="clue-slot" id="clue-privacy">
+              <span><strong>3. Порушення приватності</strong> — чужі фото без дозволу</span>
+              <span class="stamp stamp-outline" id="clue-status-privacy">Не знайдено</span>
+            </div>
+            <div class="clue-slot" id="clue-goal">
+              <span><strong>4. Невдала мета</strong> — допис сіє паніку замість допомоги</span>
+              <span class="stamp stamp-outline" id="clue-status-goal">Не знайдено</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rewrite Exercise -->
+        <div class="ink-block" style="display: grid; gap: var(--space-md);">
+          <h3>Твоє завдання: перепиши допис правильно</h3>
+          <p style="margin: 0;">
+            Обери спокійний варіант або відредагуй текст самостійно так, щоб у ньому були:
+            <strong>спокійний тон</strong>, <strong>посилання на офіційне джерело</strong> та <strong>відсутність паніки й чужих фото</strong>.
+          </p>
+
+          <div class="field-group">
+            <label class="field-label" for="det-rewrite">Твій відредагований допис</label>
+            <textarea class="field-control" id="det-rewrite" placeholder="Наприклад: Інформація про зміну розкладу ще не підтверджена. Слідкуємо за повідомленнями на сайті школи…"></textarea>
+          </div>
+
+          <div class="check-row">
+            <button type="button" class="btn btn-primary" onclick="checkDetectiveRewrite()">
+              <i data-lucide="search-check" width="18" height="18" aria-hidden="true"></i>
+              Перевірити правку
+            </button>
+            <button type="button" class="btn btn-secondary" onclick="insertModelRewrite()">
+              Показати зразок редакції
+            </button>
+          </div>
+
+          <div class="feedback-box" id="det-rewrite-feedback" aria-live="polite"></div>
+
+          <!-- Quick Mini-Cases -->
+          <div class="ink-recessed" style="display: grid; gap: var(--space-sm);">
+            <span class="field-label">Кейс №2 · Думка чи факт?</span>
+            <p style="margin: 0; font-size: 0.95rem;">
+              Учень пише: <em>«Цей проєкт з робототехніки — найкращий в області, бо мені так здається»</em>. Чого бракує тексту?
+            </p>
+            <div class="choice-pills">
+              <button type="button" class="choice-pill" onclick="answerMiniCase(this, false, 'case2')">Більше знаків оклику</button>
+              <button type="button" class="choice-pill" onclick="answerMiniCase(this, true, 'case2')">Відокремити думку («Я вважаю…») і додати факти</button>
+              <button type="button" class="choice-pill" onclick="answerMiniCase(this, false, 'case2')">Додати геолокацію</button>
+            </div>
+            <div class="feedback-box" id="fb-case2" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MODULE 4: ЧЕКЛІСТ «ПАУЗА» І БЕЗПЕКА
+         ========================================================= -->
+    <section id="lab-pauza" class="trainer-section" aria-labelledby="h-pauza">
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="stamp">Модуль 4 · Чекліст та безпека</span>
+          <h2 id="h-pauza" class="misregister">Зроби «ПАУЗУ» перед публікацією</h2>
+          <p class="section-sub">
+            ПАУЗА — п'ять швидких перевірок, які захищають репутацію автора і безпеку читачів.
+            Натисни на кожну літеру, а потім відсортуй ситуації за правилами приватності.
+          </p>
+        </div>
+        <span class="stamp stamp-outline" id="badge-m4">Безпека: 0 / 20</span>
+      </div>
+
+      <!-- Interactive PAUZA Acronym -->
+      <div style="display: grid; gap: var(--space-md);">
+        <div class="pauza-strip" role="tablist" aria-label="Правило ПАУЗА">
+          <button type="button" class="pauza-btn active" id="pauza-btn-0" onclick="selectPauzaLetter(0)">
+            <span class="pauza-letter">П</span>
+            <span class="pauza-word">Правда</span>
+          </button>
+          <button type="button" class="pauza-btn" id="pauza-btn-1" onclick="selectPauzaLetter(1)">
+            <span class="pauza-letter">А</span>
+            <span class="pauza-word">Адресат</span>
+          </button>
+          <button type="button" class="pauza-btn" id="pauza-btn-2" onclick="selectPauzaLetter(2)">
+            <span class="pauza-letter">У</span>
+            <span class="pauza-word">Уважність</span>
+          </button>
+          <button type="button" class="pauza-btn" id="pauza-btn-3" onclick="selectPauzaLetter(3)">
+            <span class="pauza-letter">З</span>
+            <span class="pauza-word">Захист</span>
+          </button>
+          <button type="button" class="pauza-btn" id="pauza-btn-4" onclick="selectPauzaLetter(4)">
+            <span class="pauza-letter">А</span>
+            <span class="pauza-word">Авторство</span>
+          </button>
+        </div>
+
+        <div class="ink-block-yellow" id="pauza-detail-panel" aria-live="polite">
+          <h3 id="pauza-detail-title">П — Правда: Чи перевірені факти?</h3>
+          <p id="pauza-detail-text" style="margin: 0;">
+            Знайди першоджерело, дату й підтвердження. Не видавай власне припущення або чутку від знайомого за доведений факт.
+          </p>
+        </div>
+      </div>
+
+      <!-- Safety Sorter -->
+      <div style="margin-top: var(--space-sm);">
+        <h3>Практикум безпеки: чи можна це публікувати? (+20 балів)</h3>
+        <p class="section-sub" style="margin-bottom: var(--space-md);">
+          Перевіряй фон на фото (бейджі, адреси, документи) та пам'ятай про дозвіл людей на знімку. Оціни кожен із 8 випадків:
+        </p>
+        <div class="safety-grid" id="safety-sorter-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MODULE 5: ПІДСУМКОВЕ ТЕСТУВАННЯ ТА РЕФЛЕКСІЯ
+         ========================================================= -->
+    <section id="lab-quiz" class="trainer-section" aria-labelledby="h-quiz" style="border-bottom: none;">
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="stamp">Модуль 5 · Перевір себе</span>
+          <h2 id="h-quiz" class="misregister">Підсумковий тест і ситуаційні задачі</h2>
+          <p class="section-sub">
+            8 запитань із миттєвим фідбеком і підказками. Наприкінці сформуй власне правило публікацій та збережи результат.
+          </p>
+        </div>
+        <span class="stamp stamp-outline" id="badge-m5">Тест: 0 / 20</span>
+      </div>
+
+      <div class="quiz-card" id="quiz-container">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+          <span class="stamp" id="quiz-progress-label">Питання 1 з 8</span>
+          <span class="stat-label" id="quiz-score-label">Правильних відповідей: 0</span>
+        </div>
+
+        <h3 id="quiz-question-text">Завантаження запитання…</h3>
+
+        <div class="quiz-options" id="quiz-options-list"></div>
+
+        <div class="check-row">
+          <button type="button" class="btn btn-secondary" id="btn-quiz-hint" onclick="toggleQuizHint()">
+            <i data-lucide="lightbulb" width="18" height="18" aria-hidden="true"></i>
+            Показати підказку
+          </button>
+          <button type="button" class="btn btn-blue" id="btn-quiz-next" onclick="nextQuizQuestion()" disabled>
+            Наступне запитання
+            <i data-lucide="arrow-right" width="18" height="18" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="feedback-box is-info" id="quiz-hint-box" aria-live="polite"></div>
+        <div class="feedback-box" id="quiz-feedback-box" aria-live="polite"></div>
+      </div>
+
+      <!-- Final Reflection & Certificate Export -->
+      <div class="ink-block-blue" style="display: grid; gap: var(--space-md);">
+        <h3>Рефлексія: твоє правило цифрового образу</h3>
+        <div class="two-col-equal">
+          <div class="field-group">
+            <label class="field-label" for="refl-name">Твоє ім'я або нікнейм (для пам'ятки)</label>
+            <input type="text" class="field-control" id="refl-name" placeholder="Наприклад: Олексій, 7-Б" oninput="saveReflectionInput()">
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="refl-pledge">Заверши фразу: «Перед наступною публікацією я обов'язково…»</label>
+            <input type="text" class="field-control" id="refl-pledge" placeholder="перевірю факти за правилом ПАУЗА та приберу зайві дані" oninput="saveReflectionInput()">
+          </div>
+        </div>
+        <div class="check-row">
+          <button type="button" class="btn btn-primary" onclick="downloadCertificate()">
+            <i data-lucide="award" width="18" height="18" aria-hidden="true"></i>
+            Завантажити підсумковий звіт (.txt)
+          </button>
+        </div>
+        <div class="feedback-box" id="refl-feedback" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SOURCES FOOTER -->
+    <footer class="sources-footer">
+      <strong>Джерела та навчальні матеріали:</strong>
+      <span>
+        Матеріали уроку «Публікації для соціальних мереж» для 7 класу (IT-Science, Оксана Коваленко);
+        пам'ятка «Етапи та види публікацій у соцмережах» (Пістація);
+        підручник з інформатики (розділ «Підготовка текстів для дописів»);
+        матеріали з онлайн-безпеки підлітків UNICEF Україна та Дія.Освіта («Цифровий слід і приватність»).
+      </span>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+
+  <script>
+    /* ==========================================================
+       DATA DEFINITIONS (All strings in backticks for safety)
+       ========================================================== */
+    const toneExperiments = {
+      1: {
+        meta: `Варіант 1 · Шкільний конкурс`,
+        badge: `Байдужість чи поспіх`,
+        text: `«Сьогодні був конкурс. Було нормально».`,
+        tags: [],
+        likes: 12,
+        comments: 1,
+        note: `Читачі проходять повз`,
+        conclusion: `Надто короткий і беземоційний текст без деталей справляє враження, ніби подія авторові нецікава.`,
+        metrics: {
+          gram: { val: 55, text: `Формально без помилок, але речення занадто обірвані.` },
+          val:  { val: 30, text: `Не зрозуміло, що саме автор цінує та підтримує.` },
+          att:  { val: 50, text: `Немає грубості, але й немає теплоти до команди чи читачів.` },
+          rel:  { val: 40, text: `Мало конкретних фактів — не ясно, що це за конкурс.` }
+        }
+      },
+      2: {
+        meta: `Варіант 2 · Шкільний конкурс`,
+        badge: `Відповідальність і вдячність`,
+        text: `«Сьогодні ми вперше представили власний проєкт на шкільному конкурсі!\nБуло хвилююче, цікаво й трохи несподівано.\nНайбільше пишаюся нашою командою!»`,
+        tags: [`#шкільнаІніціатива`, `#команда`, `#7клас`],
+        likes: 128,
+        comments: 24,
+        note: `Підписники підтримують і коментують`,
+        conclusion: `Конкретна подія, щирі емоції, повага до команди та доречні хештеги створюють довіру й позитивний цифровий образ.`,
+        metrics: {
+          gram: { val: 95, text: `Грамотний, структурований текст із живими реченнями.` },
+          val:  { val: 95, text: `Автор цінує командну роботу, розвиток та взаємну підтримку.` },
+          att:  { val: 95, text: `Щире й поважне ставлення до учасників і читачів.` },
+          rel:  { val: 90, text: `Є чіткий факт (перший власний проєкт на конкурсі) і чесні емоції.` }
+        }
+      },
+      3: {
+        meta: `Варіант 3 · Шкільний конкурс`,
+        badge: `Самовпевненість і тиск`,
+        text: `«Найкраща команда! Хто не прийшов — сам винен 😎»`,
+        tags: [`#найкращі`],
+        likes: 19,
+        comments: 6,
+        note: `Частина читачів почувається ображеною`,
+        conclusion: `Фраза «хто не прийшов — сам винен» відштовхує людей, які не змогли прийти, і створює образ зверхнього автора.`,
+        metrics: {
+          gram: { val: 70, text: `Коротке речення, проте тон різкий і зневажливий.` },
+          val:  { val: 40, text: `Акцент лише на перевазі над іншими, без поваги.` },
+          att:  { val: 25, text: `Зверхність до тих, хто не був присутній.` },
+          rel:  { val: 35, text: `Жодної корисної інформації про сам конкурс чи результат.` }
+        }
+      }
+    };
+
+    const toneClassifierItems = [
+      {
+        id: `tc1`,
+        quote: `«Усі повинні прийти завтра до актової зали о 14:00!»`,
+        correct: `Наказ`,
+        explain: `Слова «усі повинні» звучать як наказ, позбавляють вибору та викликають спротив.`
+      },
+      {
+        id: `tc2`,
+        quote: `«Долучайся до шкільної екоакції в п'ятницю, якщо хочеш допомогти 🌱»`,
+        correct: `Запрошення`,
+        explain: `Дружній тон, чітка пропозиція та свобода вибору мотивують долучитися.`
+      },
+      {
+        id: `tc3`,
+        quote: `«Тільки байдужі не прийдуть підтримати наш проєкт!»`,
+        correct: `Маніпуляція`,
+        explain: `Текст тисне й соромить читачів, нав'язуючи почуття провини.`
+      },
+      {
+        id: `tc4`,
+        quote: `«Будемо раді кожному внеску — навіть невеликому!»`,
+        correct: `Повага`,
+        explain: `Слова показують цінність кожної людини та створюють атмосферу довіри.`
+      }
+    ];
+
+    const builderPresets = {
+      eco: {
+        hooks: [
+          { val: `strong`, label: `За 40 хвилин перетворимо шкільне подвір'я на зелений сад!` },
+          { val: `question`, label: `Як зробити школу затишнішою вже цієї п'ятниці?` },
+          { val: `weak`, label: `Сьогодні хочу написати один пост про школу.` }
+        ],
+        body: `У п'ятницю о 14:30 учні 7-х класів висаджують кущі біля головного входу. Рукавички та інвентар уже підготував наш гурток.`,
+        ctas: [
+          { val: `respect`, label: `Долучайся, якщо маєш 30 вільних хвилин — будемо раді кожному!` },
+          { val: `discuss`, label: `Напиши в коментарях, які рослини хотів би бачити біля школи.` },
+          { val: `pressure`, label: `Тільки ледарі залишаться вдома! Усі мусять бути!` }
+        ],
+        hashtags: [`#шкільнаІніціатива`, `#еко7клас`, `#разом`],
+        emoji: `🌱`
+      },
+      scratch: {
+        hooks: [
+          { val: `strong`, label: `Ми створили гру в Scratch, яка допомагає вчити правила безпеки!` },
+          { val: `question`, label: `Чи можна написати мінігру в Scratch за один тиждень? Ми перевірили!` },
+          { val: `weak`, label: `Ну ось, робили ми там щось на уроці.` }
+        ],
+        body: `На уроці інформатики команда 7-А розробила 3 рівні вікторини з алгоритмами розгалуження та підрахунком балів.`,
+        ctas: [
+          { val: `respect`, label: `Будемо раді твоїм порадам у коментарях — тестуй і ділися враженнями!` },
+          { val: `discuss`, label: `Яку функцію варто додати на 4-й рівень? Пропонуй ідеї!` },
+          { val: `pressure`, label: `Хто не похвалить проєкт — той нічого не тямить в ІТ.` }
+        ],
+        hashtags: [`#інформатика7клас`, `#ScratchПроєкт`, `#кодуємоРазом`],
+        emoji: `💻`
+      },
+      fair: {
+        hooks: [
+          { val: `strong`, label: `Домашня випічка, наліпки та збір на підтримку притулку для тварин!` },
+          { val: `question`, label: `Знаєш, що буде у шкільному холі на великій перерві в четвер?` },
+          { val: `weak`, label: `У четвер у школі щось відбудеться.` }
+        ],
+        body: `20 грудня з 10:00 до 13:00 відбудеться шкільний благодійний ярмарок. Усі зібрані кошти передамо міському притулку для тварин.`,
+        ctas: [
+          { val: `respect`, label: `Завітай на перерві — кожен внесок важливий і допомагає!` },
+          { val: `discuss`, label: `Які вироби чи смаколики ти любиш на ярмарках найбільше?` },
+          { val: `pressure`, label: `Не прийдеш — значить тобі байдуже!` }
+        ],
+        hashtags: [`#шкільнийЯрмарок`, `#добріСправи`, `#разомСильніші`],
+        emoji: `💛`
+      }
+    };
+
+    const pauzaDetails = [
+      {
+        title: `П — Правда: Чи перевірені факти?`,
+        text: `Знайди першоджерело, дату й підтвердження. Відокремлюй власну думку («Я вважаю…») від перевірених фактів, щоб не поширювати чутки.`
+      },
+      {
+        title: `А — Адресат: Кому й навіщо я пишу?`,
+        text: `Подумай про свою цільову аудиторію: однокласників, вчителів чи батьків. Мета допису має допомагати, інформувати або об'єднувати, а не лякати.`
+      },
+      {
+        title: `У — Уважність: Чи зрозумілий і грамотний текст?`,
+        text: `Перечитай текст перед натисканням «Опублікувати». Короткі речення, абзаци та відсутність помилок роблять твій цифровий образ переконливим.`
+      },
+      {
+        title: `З — Захист: Чи немає приватних даних?`,
+        text: `Ніколи не викладай домашню адресу, геолокацію в реальному часі, телефон, паролі, документи чи фото інших людей без їхньої згоди.`
+      },
+      {
+        title: `А — Авторство: Чи маю право на фото й текст?`,
+        text: `Поважай працю інших: не копіюй чужі тексти, фотографії чи музику без дозволу, а за потреби додавай посилання на автора або джерело.`
+      }
+    ];
+
+    const safetyItems = [
+      {
+        id: `sf1`,
+        text: `Фото залізничного квитка на поїзд зі штрих-кодом та прізвищем перед поїздкою`,
+        safe: false,
+        why: `Небезпечно! Квитки, документи та штрих-коди містять персональні дані, якими можуть скористатися зловмисники.`
+      },
+      {
+        id: `sf2`,
+        text: `Оголошення про відкритий шкільний ярмарок у холі школи без чужих контактів`,
+        safe: true,
+        why: `Безпечно! Публічний анонс шкільного заходу інформує аудиторію і не розкриває особистих даних.`
+      },
+      {
+        id: `sf3`,
+        text: `Сторіс із геолокацією: «Сьогодні сам удома, адреса вул. Садова, 14»`,
+        safe: false,
+        why: `Небезпечно! Ніколи не публікуй точну домашню адресу та повідомлення про те, що ти вдома сам.`
+      },
+      {
+        id: `sf4`,
+        text: `Фото власного проєкту з робототехніки на нейтральному столі без документів на фоні`,
+        safe: true,
+        why: `Безпечно! Це творчий результат на нейтральному фоні, який не містить конфіденційної інформації.`
+      },
+      {
+        id: `sf5`,
+        text: `Невдале смішне фото однокласника без його дозволу («хай усі посміються»)`,
+        safe: false,
+        why: `Небезпечно! Чужі фото не можна публікувати без дозволу, особливо якщо вони можуть принизити людину.`
+      },
+      {
+        id: `sf6`,
+        text: `Фото нової банківської картки з обох боків для похвали перед друзями`,
+        safe: false,
+        why: `Небезпечно! Банківські дані, номери карток, паролі та коди підтвердження категорично заборонено публікувати.`
+      },
+      {
+        id: `sf7`,
+        text: `Коротка порада з оформлення презентації з посиланням на офіційну інструкцію`,
+        safe: true,
+        why: `Безпечно! Корисний освітній контент із зазначеним джерелом покращує твій цифровий образ.`
+      },
+      {
+        id: `sf8`,
+        text: `Селфі в кабінеті, де на фоні на парті видно бейдж із телефоном та списком класу`,
+        safe: false,
+        why: `Небезпечно! Завжди перевіряй фон фото: бейджі, папери й документи на задньому плані розкривають зайві дані.`
+      }
+    ];
+
+    const quizQuestions = [
+      {
+        q: `1. Що формує цифровий образ людини в соціальних мережах?`,
+        options: [
+          `Лише аватарка та кількість підписників`,
+          `Профіль, дописи, коментарі, реакції та спосіб спілкування з іншими`,
+          `Тільки назва шкільної групи в месенджері`,
+          `Кількість хештегів під останньою фотографією`
+        ],
+        correct: 1,
+        hint: `Згадай визначення з першого блоку: враження складається з усього, що ти робиш і пишеш онлайн.`,
+        explain: `Цифровий образ формується комплексно — з твого профілю, текстів, фото, коментарів і тону спілкування.`
+      },
+      {
+        q: `2. Чому текст називають «цифровим обличчям» автора?`,
+        options: [
+          `Бо без тексту неможливо зареєструвати акаунт`,
+          `Бо за словами незнайома людина одразу оцінює грамотність, цінності, ставлення та надійність автора`,
+          `Бо текст автоматично перетворюється на фото профілю`,
+          `Бо соцмережі дозволяють публікувати лише довгі статті`
+        ],
+        correct: 1,
+        hint: `Подумай про 4 критерії оцінки автора з Модуля 1.`,
+        explain: `Навіть не знаючи тебе особисто, читачі за твоїми словами роблять висновки про твою повагу, культуру й надійність.`
+      },
+      {
+        q: `3. Обери п'ять ознак вдалого допису:`,
+        options: [
+          `Змістовність, зрозумілість, щирість, грамотність, повага`,
+          `Капслок, таємничість, багато знаків оклику, плітки, довгі речення`,
+          `Тільки емодзі, відсутність абзаців, наказний тон, копіпаст, хештеги`,
+          `Гучний заголовок, чуже фото, перепост без перевірки, тиск, поспіх`
+        ],
+        correct: 0,
+        hint: `Ці 5 ознак ти бачив у Конструкторі сильного допису.`,
+        explain: `Вдалий допис має конкретну думку, легко читається, написаний чесно, грамотно та з повагою до читачів.`
+      },
+      {
+        q: `4. Чому перед натисканням кнопки «Опублікувати» варто перевірити допис, навіть якщо його можна потім видалити?`,
+        options: [
+          `Бо видалення допису коштує грошей`,
+          `Бо навіть видалений допис міг залишитися у вигляді скриншота, копії або пересланого повідомлення`,
+          `Бо соцмережі забороняють видаляти тексти`,
+          `Бо після видалення блокують камеру смартфона`
+        ],
+        correct: 1,
+        hint: `Згадай правило про цифровий слід із вступних карток.`,
+        explain: `Усе, що потрапило в мережу хоча б на кілька секунд, хтось уже міг зберегти або переслати.`
+      },
+      {
+        q: `5. Ти запрошуєш однокласників допомогти оформити шкільний стенд. Яке формулювання демонструє повагу, а не маніпуляцію?`,
+        options: [
+          `«Тільки ліниві не прийдуть допомагати після уроків!»`,
+          `«Усі зобов'язані бути в кабінеті о 15:00 без виправдань!»`,
+          `«Шукаємо помічників для оформлення стенду в середу — будемо раді кожному внеску, навіть 15 хвилинам!»`,
+          `«Хто не прийде, сам винен, що стенд буде порожній.»`
+        ],
+        correct: 2,
+        hint: `Шукай варіант, який запрошує й цінує участь, а не соромить або наказує.`,
+        explain: `Поважний тон запрошує до співпраці та залишає людині право вибору без тиску.`
+      },
+      {
+        q: `6. Знайомий надіслав повідомлення: «ТЕРМІНОВО!!! Завтра уроків не буде, перешли всім!». Як діяти за чеклістом «ПАУЗА»?`,
+        options: [
+          `Одразу переслати в усі шкільні чати, щоб попередити першим`,
+          `Перевірити факт за офіційним джерелом (літера П — Правда) та не поширювати неперевірені чутки`,
+          `Додати слово «сенсація» і викласти в сторіс`,
+          `Видати це за власний прогноз`
+        ],
+        correct: 1,
+        hint: `Перша літера правила ПАУЗА підказує, що робити з фактами.`,
+        explain: `Перевірка першоджерела (Правда) зупиняє паніку й береже твою репутацію надійного автора.`
+      },
+      {
+        q: `7. На веселому фото з класу ти помічаєш на задньому плані відкритий журнал із телефонами учнів і документи. Що варто зробити?`,
+        options: [
+          `Опублікувати так, бо на фото майже нічого не видно`,
+          `Не публікувати фото в такому вигляді: замалювати/обрізати фон або зробити нове на нейтральному фоні, та спитати дозволу друзів`,
+          `Додати геолокацію, щоб усі знали, де лежать документи`,
+          `Написати під фото номери телефонів, щоб їх було краще видно`
+        ],
+        correct: 1,
+        hint: `Літера З (Захист) нагадує про перевірку фону фотографій.`,
+        explain: `Фон фотографії часто містить чутливі дані (документи, бейджі, адреси). Їх не можна оприлюднювати.`
+      },
+      {
+        q: `8. Ти готуєш допис про цікавий науковий факт і хочеш додати фотографію іншого фотографа з інтернету. Як вчинити правильно?`,
+        options: [
+          `Просто зберегти й опублікувати без підпису`,
+          `Написати, що це твоє власне фото`,
+          `Переконатися, що зображення дозволене для використання, та вказати автора й джерело (літера А — Авторство)`,
+          `Обрізати водяний знак автора`
+        ],
+        correct: 2,
+        hint: `Згадай останню літеру чекліста ПАУЗА та правила відповідальної публікації.`,
+        explain: `Повага до авторства — ознака відповідального автора: чужі фото та тексти не можна привласнювати без дозволу й згадки автора.`
+      }
+    ];
+
+    /* ==========================================================
+       APPLICATION STATE (Persisted via notebookAppApi)
+       ========================================================== */
+    let appState = {
+      toneExpActive: 1,
+      toneClassified: {},     // { tc1: true, ... }
+      builderScored: false,
+      builderPreset: `eco`,
+      detectiveFlaws: [],     // ['pressure', 'goal', 'source', 'privacy']
+      detectiveRewriteDone: false,
+      detectiveMiniCaseDone: false,
+      pauzaActive: 0,
+      safetyAnswered: {},     // { sf1: true, ... }
+      quizIndex: 0,
+      quizAnswers: {},        // { 0: { selected: 1, correct: true }, ... }
+      reflName: ``,
+      reflPledge: ``
+    };
+
+    /* ==========================================================
+       PERSISTENCE HELPERS
+       ========================================================== */
+    async function saveState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (err) {
+          // Non-fatal in preview
+        }
+      }
+    }
+
+    function computeScores() {
+      // Module 1: 4 items * 5 pts = 20 pts
+      const m1Count = Object.values(appState.toneClassified).filter(Boolean).length;
+      const m1Score = m1Count * 5;
+      const m1Done = m1Count === toneClassifierItems.length;
+
+      // Module 2: builderScored = 20 pts
+      const m2Score = appState.builderScored ? 20 : 0;
+      const m2Done = appState.builderScored;
+
+      // Module 3: 4 flaws * 2.5 = 10 pts + rewrite (6 pts) + minicase (4 pts) = 20 pts
+      const flawsFound = appState.detectiveFlaws.length;
+      const m3Score = Math.round(flawsFound * 2.5) + (appState.detectiveRewriteDone ? 6 : 0) + (appState.detectiveMiniCaseDone ? 4 : 0);
+      const m3Done = flawsFound === 4 && appState.detectiveRewriteDone;
+
+      // Module 4: 8 safety items -> 20 pts (2.5 pts each, rounded)
+      const sfCorrect = Object.values(appState.safetyAnswered).filter(Boolean).length;
+      const m4Score = Math.round((sfCorrect / safetyItems.length) * 20);
+      const m4Done = Object.keys(appState.safetyAnswered).length === safetyItems.length;
+
+      // Module 5: 8 quiz questions -> 20 pts (2.5 pts each, rounded)
+      const qCorrect = Object.values(appState.quizAnswers).filter(a => a && a.correct).length;
+      const m5Score = Math.round((qCorrect / quizQuestions.length) * 20);
+      const m5Done = Object.keys(appState.quizAnswers).length === quizQuestions.length;
+
+      const total = Math.min(100, m1Score + m2Score + m3Score + m4Score + m5Score);
+      const modulesDone = [m1Done, m2Done, m3Done, m4Done, m5Done].filter(Boolean).length;
+
+      return { m1Count, m1Score, m1Done, m2Score, m2Done, m3Score, m3Done, m4Score, m4Done, m5Score, m5Done, qCorrect, total, modulesDone };
+    }
+
+    function updateDashboardHUD() {
+      const s = computeScores();
+      const scoreEl = document.getElementById('total-score');
+      const modEl = document.getElementById('modules-done');
+      const barEl = document.getElementById('overall-progress-bar');
+
+      if (scoreEl) scoreEl.textContent = `${s.total} / 100`;
+      if (modEl) modEl.textContent = `${s.modulesDone} / 5`;
+      if (barEl) barEl.style.width = `${(s.modulesDone / 5) * 100}%`;
+
+      const b1 = document.getElementById('badge-m1');
+      if (b1) b1.textContent = `Завдання: ${s.m1Count} / 4 (${s.m1Score} балів)`;
+      const b2 = document.getElementById('badge-m2');
+      if (b2) b2.textContent = `Оцінка конструктора: ${s.m2Score} / 20`;
+      const b3 = document.getElementById('badge-m3');
+      if (b3) b3.textContent = `Розслідування: ${s.m3Score} / 20`;
+      const b4 = document.getElementById('badge-m4');
+      if (b4) b4.textContent = `Безпека: ${s.m4Score} / 20`;
+      const b5 = document.getElementById('badge-m5');
+      if (b5) b5.textContent = `Тест: ${s.m5Score} / 20`;
+
+      const navMap = [
+        ['nav-m1', s.m1Done],
+        ['nav-m2', s.m2Done],
+        ['nav-m3', s.m3Done],
+        ['nav-m4', s.m4Done],
+        ['nav-m5', s.m5Done]
+      ];
+      navMap.forEach(([id, done]) => {
+        const el = document.getElementById(id);
+        if (el) {
+          if (done) el.classList.add('done');
+          else el.classList.remove('done');
+        }
+      });
+    }
+
+    /* ==========================================================
+       MODULE 1: TONE EXPERIMENT & CLASSIFIER
+       ========================================================== */
+    function selectToneExperiment(num) {
+      const data = toneExperiments[num];
+      if (!data) return;
+      appState.toneExpActive = num;
+
+      [1, 2, 3].forEach(i => {
+        const btn = document.getElementById(`tone-tab-${i}`);
+        if (btn) {
+          if (i === num) btn.classList.add('is-active');
+          else btn.classList.remove('is-active');
+        }
+      });
+
+      const meta = document.getElementById('exp-post-meta');
+      const badge = document.getElementById('exp-post-badge');
+      const body = document.getElementById('exp-post-text');
+      const tags = document.getElementById('exp-post-tags');
+      const likes = document.getElementById('exp-likes');
+      const comments = document.getElementById('exp-comments');
+      const note = document.getElementById('exp-reaction-note');
+      const concl = document.getElementById('exp-conclusion');
+
+      if (meta) meta.textContent = data.meta;
+      if (badge) badge.textContent = data.badge;
+      if (body) body.textContent = data.text;
+      if (tags) {
+        tags.innerHTML = data.tags.map(t => `<span class="hashtag-chip">${t}</span>`).join('');
+      }
+      if (likes) likes.textContent = String(data.likes);
+      if (comments) comments.textContent = String(data.comments);
+      if (note) note.textContent = data.note;
+      if (concl) concl.innerHTML = `<strong>Висновок експерименту:</strong> ${data.conclusion}`;
+
+      const m = data.metrics;
+      updateMetricRow('gram', m.gram);
+      updateMetricRow('val', m.val);
+      updateMetricRow('att', m.att);
+      updateMetricRow('rel', m.rel);
+      saveState();
+    }
+
+    function updateMetricRow(key, info) {
+      const valEl = document.getElementById(`m-${key}-val`);
+      const barEl = document.getElementById(`m-${key}-bar`);
+      const noteEl = document.getElementById(`m-${key}-note`);
+      if (valEl) valEl.textContent = `${info.val}%`;
+      if (barEl) barEl.style.width = `${info.val}%`;
+      if (noteEl) noteEl.textContent = info.text;
+    }
+
+    function renderToneClassifier() {
+      const grid = document.getElementById('tone-classifier-grid');
+      if (!grid) return;
+      const options = [`Наказ`, `Запрошення`, `Маніпуляція`, `Повага`];
+
+      grid.innerHTML = toneClassifierItems.map(item => {
+        const solved = appState.toneClassified[item.id] === true;
+        const buttonsHtml = options.map(opt => {
+          let cls = 'choice-pill';
+          if (solved && opt === item.correct) cls += ' selected-correct';
+          return `<button type="button" class="${cls}" onclick="classifyTone('${item.id}', '${opt}', this)" ${solved ? 'disabled' : ''}>${opt}</button>`;
+        }).join('');
+
+        const fbHtml = solved
+          ? `<div class="feedback-box visible is-success" id="fb-${item.id}">Правильно! Це <strong>${item.correct}</strong>. ${item.explain}</div>`
+          : `<div class="feedback-box" id="fb-${item.id}" aria-live="polite"></div>`;
+
+        return `
+          <div class="classifier-card">
+            <div class="quote-sample">${item.quote}</div>
+            <div class="choice-pills" role="group" aria-label="Обери тон">${buttonsHtml}</div>
+            ${fbHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function classifyTone(id, choice, btn) {
+      const item = toneClassifierItems.find(x => x.id === id);
+      const fb = document.getElementById(`fb-${id}`);
+      if (!item || !fb) return;
+
+      if (choice === item.correct) {
+        appState.toneClassified[id] = true;
+        fb.className = 'feedback-box visible is-success';
+        fb.innerHTML = `Правильно! Це <strong>${item.correct}</strong>. ${item.explain}`;
+        if (btn && btn.parentElement) {
+          Array.from(btn.parentElement.querySelectorAll('button')).forEach(b => {
+            b.disabled = true;
+            if (b === btn) b.classList.add('selected-correct');
+          });
+        }
+        updateDashboardHUD();
+        saveState();
+      } else {
+        if (btn) btn.classList.add('selected-wrong');
+        fb.className = 'feedback-box visible is-error';
+        fb.innerHTML = `Не зовсім. Подумай: чи дає ця фраза свободу вибору, чи тисне на читача? Спробуй ще раз!`;
+      }
+    }
+
+    /* ==========================================================
+       MODULE 2: POST BUILDER
+       ========================================================== */
+    function applyBuilderPreset() {
+      const topicEl = document.getElementById('bld-topic');
+      const hookEl = document.getElementById('bld-hook');
+      const bodyEl = document.getElementById('bld-body');
+      const ctaEl = document.getElementById('bld-cta');
+      if (!topicEl || !hookEl || !bodyEl || !ctaEl) return;
+
+      const key = topicEl.value;
+      appState.builderPreset = key;
+      const preset = builderPresets[key] || builderPresets.eco;
+
+      hookEl.innerHTML = preset.hooks.map(h => `<option value="${h.val}">${h.label}</option>`).join('');
+      bodyEl.value = preset.body;
+      ctaEl.innerHTML = preset.ctas.map(c => `<option value="${c.val}">${c.label}</option>`).join('');
+
+      updateBuilderPreview();
+    }
+
+    function updateBuilderPreview() {
+      const topicEl = document.getElementById('bld-topic');
+      const goalEl = document.getElementById('bld-goal');
+      const hookEl = document.getElementById('bld-hook');
+      const bodyEl = document.getElementById('bld-body');
+      const ctaEl = document.getElementById('bld-cta');
+      const paraEl = document.getElementById('bld-paragraphs');
+      const emoEl = document.getElementById('bld-emojis');
+      const hashEl = document.getElementById('bld-hashtags');
+
+      if (!topicEl || !goalEl || !hookEl || !bodyEl || !ctaEl) return;
+
+      const preset = builderPresets[topicEl.value] || builderPresets.eco;
+      const hookText = hookEl.options[hookEl.selectedIndex] ? hookEl.options[hookEl.selectedIndex].text : '';
+      const bodyText = bodyEl.value.trim();
+      const ctaText = ctaEl.options[ctaEl.selectedIndex] ? ctaEl.options[ctaEl.selectedIndex].text : '';
+
+      const usePara = paraEl ? paraEl.checked : true;
+      const useEmo = emoEl ? emoEl.checked : true;
+      const useHash = hashEl ? hashEl.checked : true;
+
+      const emoSuffix = useEmo ? ` ${preset.emoji}` : '';
+      const sep = usePara ? `\n\n` : ` `;
+      const fullText = [hookText + emoSuffix, bodyText, ctaText].filter(Boolean).join(sep);
+
+      const previewText = document.getElementById('bld-preview-text');
+      const previewTags = document.getElementById('bld-preview-tags');
+      const previewMeta = document.getElementById('bld-preview-meta');
+      const previewType = document.getElementById('bld-preview-type');
+      const charCount = document.getElementById('bld-char-count');
+      const readEl = document.getElementById('bld-readability');
+
+      const goalNames = {
+        invite: `Об'єднує`,
+        inform: `Інформує`,
+        explain: `Пояснює`
+      };
+
+      if (previewText) previewText.textContent = fullText;
+      if (previewMeta) previewMeta.textContent = `Попередній перегляд · Мета: ${goalNames[goalEl.value] || 'Публікація'}`;
+      if (previewType) previewType.textContent = goalNames[goalEl.value] || 'Пост';
+      if (previewTags) {
+        previewTags.innerHTML = useHash
+          ? preset.hashtags.map(h => `<span class="hashtag-chip">${h}</span>`).join('')
+          : `<span class="social-meta">Хештеги вимкнено</span>`;
+      }
+      if (charCount) charCount.textContent = String(fullText.length);
+      if (readEl) readEl.textContent = usePara && bodyText.length >= 25 ? `Висока` : `Потребує оформлення`;
+
+      // Update 5 signs of good post live
+      const hasStrongHook = hookEl.value !== 'weak';
+      const hasGoodBody = bodyText.length >= 30;
+      const isRespectfulCta = ctaEl.value !== 'pressure';
+
+      setQualityBadge('q-content', hasGoodBody && hasStrongHook);
+      setQualityBadge('q-clarity', usePara && bodyText.length >= 20);
+      setQualityBadge('q-sincere', hasStrongHook);
+      setQualityBadge('q-literacy', bodyText.length >= 15);
+      setQualityBadge('q-respect', isRespectfulCta);
+    }
+
+    function setQualityBadge(id, isOk) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const spans = el.querySelectorAll('span');
+      if (isOk) {
+        el.className = 'quality-badge ok';
+        if (spans[1]) spans[1].textContent = 'OK';
+      } else {
+        el.className = 'quality-badge warn';
+        if (spans[1]) spans[1].textContent = 'Увага';
+      }
+    }
+
+    function evaluateBuilderPost() {
+      const hookEl = document.getElementById('bld-hook');
+      const bodyEl = document.getElementById('bld-body');
+      const ctaEl = document.getElementById('bld-cta');
+      const paraEl = document.getElementById('bld-paragraphs');
+      const fb = document.getElementById('bld-feedback');
+      if (!hookEl || !bodyEl || !ctaEl || !fb) return;
+
+      const issues = [];
+      if (hookEl.value === 'weak') issues.push(`заміни зачіпку на конкретну або інтригуючу фразу`);
+      if (bodyEl.value.trim().length < 30) issues.push(`додай конкретних фактів у зміст (хто, де, коли)`);
+      if (ctaEl.value === 'pressure') issues.push(`заміни маніпулятивний заклик («ледарі / мусять») на поважне запрошення`);
+      if (paraEl && !paraEl.checked) issues.push(`розбий текст на абзаци для кращого читання`);
+
+      if (issues.length === 0) {
+        appState.builderScored = true;
+        fb.className = 'feedback-box visible is-success';
+        fb.innerHTML = `<strong>Чудовий допис! (+20 балів)</strong> У тебе є сильна зачіпка, конкретні факти, поважний заклик до дії та охайне оформлення.`;
+        updateDashboardHUD();
+        saveState();
+      } else {
+        fb.className = 'feedback-box visible is-warning';
+        fb.innerHTML = `<strong>Майже готово! Покращ деталі:</strong> ${issues.join('; ')}.`;
+      }
+    }
+
+    function exportBuiltPost() {
+      const textEl = document.getElementById('bld-preview-text');
+      const topicEl = document.getElementById('bld-topic');
+      const hashEl = document.getElementById('bld-hashtags');
+      const fb = document.getElementById('bld-feedback');
+      if (!textEl) return;
+
+      const key = topicEl ? topicEl.value : 'eco';
+      const preset = builderPresets[key] || builderPresets.eco;
+      const tags = hashEl && hashEl.checked ? `\n\n${preset.hashtags.join(' ')}` : '';
+      const content = `ЧЕРНЕТКА ПУБЛІКАЦІЇ ДЛЯ СОЦМЕРЕЖ\n===================================\n\n${textEl.textContent}${tags}\n`;
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === 'function') {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: 'text/plain',
+          encoding: 'UTF-8',
+          filename: 'my_social_post.txt'
+        });
+      }
+      if (fb) {
+        fb.className = 'feedback-box visible is-info';
+        fb.textContent = `Чернетку сформовано та підготовлено до завантаження (my_social_post.txt).`;
+      }
+    }
+
+    /* ==========================================================
+       MODULE 3: EDITOR'S DETECTIVE
+       ========================================================== */
+    function inspectFlaw(flawKey) {
+      if (!appState.detectiveFlaws.includes(flawKey)) {
+        appState.detectiveFlaws.push(flawKey);
+      }
+      renderDetectiveFlaws();
+      updateDashboardHUD();
+      saveState();
+    }
+
+    function renderDetectiveFlaws() {
+      const keys = ['source', 'pressure', 'privacy', 'goal'];
+      keys.forEach(k => {
+        const span = document.getElementById(`susp-${k}`);
+        const status = document.getElementById(`clue-status-${k}`);
+        const found = appState.detectiveFlaws.includes(k);
+        if (span) {
+          if (found) span.classList.add('is-solved');
+          else span.classList.remove('is-solved');
+        }
+        if (status) {
+          if (found) {
+            status.textContent = `Знайдено ✓`;
+            status.className = `stamp`;
+          } else {
+            status.textContent = `Не знайдено`;
+            status.className = `stamp stamp-outline`;
+          }
+        }
+      });
+      const cnt = document.getElementById('det-found-count');
+      if (cnt) cnt.textContent = `Знайдено: ${appState.detectiveFlaws.length} з 4`;
+    }
+
+    function insertModelRewrite() {
+      const area = document.getElementById('det-rewrite');
+      if (area) {
+        area.value = `Зверніть увагу: інформація про можливе скасування уроків наразі не підтверджена. Слідкуємо за офіційними оголошеннями на сайті школи та в щоденнику класу.`;
+      }
+    }
+
+    function checkDetectiveRewrite() {
+      const area = document.getElementById('det-rewrite');
+      const fb = document.getElementById('det-rewrite-feedback');
+      if (!area || !fb) return;
+
+      const txt = area.value.trim();
+      const lower = txt.toLowerCase();
+
+      if (txt.length < 30) {
+        fb.className = 'feedback-box visible is-error';
+        fb.textContent = `Текст занадто короткий. Напиши хоча б 1–2 спокійні речення зі згадкою офіційного джерела.`;
+        return;
+      }
+
+      const badWords = [`терміново`, `сенсація`, `перешли всім`, `!!!`, `точно скасують`];
+      const hasPanic = badWords.some(w => lower.includes(w));
+      const hasCalmCheck = [`офіційн`, `перевір`, `джерел`, `сайт`, `адміністрац`, `вчител`, `підтвердж`].some(w => lower.includes(w));
+
+      if (hasPanic) {
+        fb.className = 'feedback-box visible is-warning';
+        fb.textContent = `У тексті ще залишилися слова паніки («терміново», «перешли всім», «!!!») або неперевірені твердження. Прибери їх!`;
+        return;
+      }
+
+      if (!hasCalmCheck) {
+        fb.className = 'feedback-box visible is-warning';
+        fb.textContent = `Тон уже спокійніший, але додай згадку про перевірку або офіційне джерело (наприклад: «офіційний сайт школи», «підтвердження від класного керівника»).`;
+        return;
+      }
+
+      appState.detectiveRewriteDone = true;
+      fb.className = 'feedback-box visible is-success';
+      fb.innerHTML = `<strong>Блискуча редакція! (+6 балів)</strong> Допис спокійний, без чужих фото, без емоційного тиску та спирається на офіційні джерела.`;
+      updateDashboardHUD();
+      saveState();
+    }
+
+    function answerMiniCase(btn, isCorrect, caseId) {
+      const fb = document.getElementById(`fb-${caseId}`);
+      if (!fb) return;
+      if (isCorrect) {
+        appState.detectiveMiniCaseDone = true;
+        fb.className = 'feedback-box visible is-success';
+        fb.textContent = `Правильно! (+4 бали) Особиста думка («Я вважаю…») не є перевіреним фактом — їх потрібно чітко розрізняти.`;
+        if (btn && btn.parentElement) {
+          Array.from(btn.parentElement.querySelectorAll('button')).forEach(b => {
+            b.disabled = true;
+            if (b === btn) b.classList.add('selected-correct');
+          });
+        }
+        updateDashboardHUD();
+        saveState();
+      } else {
+        if (btn) btn.classList.add('selected-wrong');
+        fb.className = 'feedback-box visible is-error';
+        fb.textContent = `Ні, це не допоможе зробити твердження правдивим. Подумай, чим відрізняється власна думка від факту.`;
+      }
+    }
+
+    /* ==========================================================
+       MODULE 4: PAUZA & SAFETY SORTER
+       ========================================================== */
+    function selectPauzaLetter(idx) {
+      const item = pauzaDetails[idx];
+      if (!item) return;
+      appState.pauzaActive = idx;
+
+      for (let i = 0; i < 5; i++) {
+        const b = document.getElementById(`pauza-btn-${i}`);
+        if (b) {
+          if (i === idx) b.classList.add('active');
+          else b.classList.remove('active');
+        }
+      }
+      const titleEl = document.getElementById('pauza-detail-title');
+      const textEl = document.getElementById('pauza-detail-text');
+      if (titleEl) titleEl.textContent = item.title;
+      if (textEl) textEl.textContent = item.text;
+      saveState();
+    }
+
+    function renderSafetySorter() {
+      const grid = document.getElementById('safety-sorter-grid');
+      if (!grid) return;
+
+      grid.innerHTML = safetyItems.map(item => {
+        const answered = Object.prototype.hasOwnProperty.call(appState.safetyAnswered, item.id);
+        const wasCorrect = appState.safetyAnswered[item.id] === true;
+
+        const safeBtnCls = answered && item.safe ? 'choice-pill selected-correct' : 'choice-pill';
+        const stopBtnCls = answered && !item.safe ? 'choice-pill selected-correct' : 'choice-pill';
+
+        const fbHtml = answered
+          ? `<div class="feedback-box visible ${wasCorrect ? 'is-success' : 'is-error'}"><strong>${wasCorrect ? 'Правильно!' : 'Не зовсім.'}</strong> ${item.why}</div>`
+          : `<div class="feedback-box" id="sf-fb-${item.id}" aria-live="polite"></div>`;
+
+        return `
+          <div class="safety-item">
+            <p style="margin: 0; font-weight: 600;">${item.text}</p>
+            <div class="safety-actions">
+              <button type="button" class="${safeBtnCls}" onclick="answerSafety('${item.id}', true)" ${answered ? 'disabled' : ''}>Можна постити</button>
+              <button type="button" class="${stopBtnCls}" onclick="answerSafety('${item.id}', false)" ${answered ? 'disabled' : ''}>Стоп! Небезпечно</button>
+            </div>
+            ${fbHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function answerSafety(id, userSaysSafe) {
+      const item = safetyItems.find(x => x.id === id);
+      if (!item) return;
+      const isCorrect = item.safe === userSaysSafe;
+      appState.safetyAnswered[id] = isCorrect;
+      renderSafetySorter();
+      updateDashboardHUD();
+      saveState();
+    }
+
+    /* ==========================================================
+       MODULE 5: FINAL QUIZ & REFLECTION
+       ========================================================== */
+    function renderQuiz() {
+      const idx = appState.quizIndex;
+      const q = quizQuestions[idx];
+      if (!q) return;
+
+      const prog = document.getElementById('quiz-progress-label');
+      const scoreLbl = document.getElementById('quiz-score-label');
+      const qText = document.getElementById('quiz-question-text');
+      const optList = document.getElementById('quiz-options-list');
+      const hintBox = document.getElementById('quiz-hint-box');
+      const fbBox = document.getElementById('quiz-feedback-box');
+      const nextBtn = document.getElementById('btn-quiz-next');
+
+      const s = computeScores();
+      if (prog) prog.textContent = `Питання ${idx + 1} з ${quizQuestions.length}`;
+      if (scoreLbl) scoreLbl.textContent = `Правильних відповідей: ${s.qCorrect} з ${quizQuestions.length}`;
+      if (qText) qText.textContent = q.q;
+      if (hintBox) {
+        hintBox.className = 'feedback-box is-info';
+        hintBox.textContent = q.hint;
+      }
+
+      const savedAns = appState.quizAnswers[idx];
+      const letters = ['А', 'Б', 'В', 'Г'];
+
+      if (optList) {
+        optList.innerHTML = q.options.map((optText, i) => {
+          let cls = 'quiz-option';
+          if (savedAns) {
+            if (i === q.correct) cls += ' is-correct';
+            else if (i === savedAns.selected && !savedAns.correct) cls += ' is-wrong';
+          }
+          return `
+            <button type="button" class="${cls}" onclick="answerQuizQuestion(${i})" ${savedAns ? 'disabled' : ''}>
+              <span class="opt-letter">${letters[i]}</span>
+              <span>${optText}</span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      if (fbBox) {
+        if (savedAns) {
+          fbBox.className = `feedback-box visible ${savedAns.correct ? 'is-success' : 'is-error'}`;
+          fbBox.innerHTML = savedAns.correct
+            ? `<strong>Правильно!</strong> ${q.explain}`
+            : `<strong>Помилка.</strong> ${q.explain}`;
+        } else {
+          fbBox.className = 'feedback-box';
+          fbBox.textContent = '';
+        }
+      }
+
+      if (nextBtn) {
+        nextBtn.disabled = !savedAns;
+        if (idx === quizQuestions.length - 1) {
+          nextBtn.innerHTML = `Переглянути підсумок <i data-lucide="check" width="18" height="18" aria-hidden="true"></i>`;
+        } else {
+          nextBtn.innerHTML = `Наступне запитання <i data-lucide="arrow-right" width="18" height="18" aria-hidden="true"></i>`;
+        }
+      }
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function answerQuizQuestion(optIdx) {
+      const idx = appState.quizIndex;
+      const q = quizQuestions[idx];
+      if (!q || appState.quizAnswers[idx]) return;
+
+      appState.quizAnswers[idx] = {
+        selected: optIdx,
+        correct: optIdx === q.correct
+      };
+      renderQuiz();
+      updateDashboardHUD();
+      saveState();
+    }
+
+    function toggleQuizHint() {
+      const hintBox = document.getElementById('quiz-hint-box');
+      if (!hintBox) return;
+      if (hintBox.classList.contains('visible')) {
+        hintBox.classList.remove('visible');
+      } else {
+        hintBox.classList.add('visible');
+      }
+    }
+
+    function nextQuizQuestion() {
+      if (appState.quizIndex < quizQuestions.length - 1) {
+        appState.quizIndex += 1;
+        renderQuiz();
+        saveState();
+      } else {
+        // Show final summary banner inside quiz feedback
+        const fbBox = document.getElementById('quiz-feedback-box');
+        const s = computeScores();
+        if (fbBox) {
+          fbBox.className = 'feedback-box visible is-success';
+          fbBox.innerHTML = `<strong>Тест завершено!</strong> Твій результат у тесті: ${s.qCorrect} з ${quizQuestions.length}. Загальний бал за тренажер: <strong>${s.total} / 100</strong>. Заповни рефлексію нижче та збережи підсумковий звіт!`;
+        }
+      }
+    }
+
+    function saveReflectionInput() {
+      const n = document.getElementById('refl-name');
+      const p = document.getElementById('refl-pledge');
+      appState.reflName = n ? n.value : '';
+      appState.reflPledge = p ? p.value : '';
+      saveState();
+    }
+
+    function downloadCertificate() {
+      const s = computeScores();
+      const name = (appState.reflName || '').trim() || 'Учень / Учениця 7 класу';
+      const pledge = (appState.reflPledge || '').trim() || 'перевіряти факти за правилом ПАУЗА та поважати читачів.';
+      const fb = document.getElementById('refl-feedback');
+
+      const report = [
+        `СЕРТИФІКАТ ПРОХОДЖЕННЯ ТРЕНАЖЕРА`,
+        `Тема: Публікації для соціальних мереж. Роль тексту для формування цифрового образу`,
+        `-----------------------------------------------------------------------`,
+        `Учасник/ця: ${name}`,
+        `Загальний результат: ${s.total} / 100 балів`,
+        `Виконано модулів: ${s.modulesDone} / 5`,
+        ``,
+        `Деталізація:`,
+        `- Модуль 1 (Мовний експеримент і тон): ${s.m1Score} / 20`,
+        `- Модуль 2 (Конструктор сильного допису): ${s.m2Score} / 20`,
+        `- Модуль 3 (Редакторський детектив): ${s.m3Score} / 20`,
+        `- Модуль 4 (Чекліст ПАУЗА і безпека): ${s.m4Score} / 20`,
+        `- Модуль 5 (Підсумковий тест): ${s.m5Score} / 20`,
+        ``,
+        `Моє правило: «Перед наступною публікацією я обов'язково ${pledge}»`
+      ].join('\n');
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === 'function') {
+        window.notebookAppApi.triggerFileDownload({
+          content: report,
+          contentType: 'text/plain',
+          encoding: 'UTF-8',
+          filename: 'digital_image_report.txt'
+        });
+      }
+
+      if (fb) {
+        fb.className = 'feedback-box visible is-success';
+        fb.textContent = `Підсумковий звіт сформовано! Набрано ${s.total} зі 100 балів.`;
+      }
+    }
+
+    /* ==========================================================
+       RESET (Inline two-step confirmation, no confirm())
+       ========================================================== */
+    function handleResetProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `Натисни ще раз для скидання`;
+        setTimeout(() => {
+          if (btn.dataset.armed === 'true') {
+            btn.dataset.armed = 'false';
+            btn.innerHTML = `<i data-lucide="rotate-ccw" width="16" height="16" aria-hidden="true"></i> Скинути прогрес`;
+            if (window.lucide) window.lucide.createIcons();
+          }
+        }, 4000);
+        return;
+      }
+
+      btn.dataset.armed = 'false';
+      btn.innerHTML = `<i data-lucide="rotate-ccw" width="16" height="16" aria-hidden="true"></i> Скинути прогрес`;
+
+      appState = {
+        toneExpActive: 1,
+        toneClassified: {},
+        builderScored: false,
+        builderPreset: `eco`,
+        detectiveFlaws: [],
+        detectiveRewriteDone: false,
+        detectiveMiniCaseDone: false,
+        pauzaActive: 0,
+        safetyAnswered: {},
+        quizIndex: 0,
+        quizAnswers: {},
+        reflName: ``,
+        reflPledge: ``
+      };
+
+      const n = document.getElementById('refl-name');
+      const p = document.getElementById('refl-pledge');
+      const detRw = document.getElementById('det-rewrite');
+      if (n) n.value = '';
+      if (p) p.value = '';
+      if (detRw) detRw.value = '';
+
+      ['bld-feedback', 'det-rewrite-feedback', 'fb-case2', 'refl-feedback'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { el.className = 'feedback-box'; el.textContent = ''; }
+      });
+
+      renderAll();
+      saveState();
+    }
+
+    function renderAll() {
+      selectToneExperiment(appState.toneExpActive || 1);
+      renderToneClassifier();
+
+      const topicEl = document.getElementById('bld-topic');
+      if (topicEl && appState.builderPreset) {
+        topicEl.value = appState.builderPreset;
+      }
+      applyBuilderPreset();
+
+      renderDetectiveFlaws();
+      selectPauzaLetter(appState.pauzaActive || 0);
+      renderSafetySorter();
+      renderQuiz();
+
+      const n = document.getElementById('refl-name');
+      const p = document.getElementById('refl-pledge');
+      if (n) n.value = appState.reflName || '';
+      if (p) p.value = appState.reflPledge || '';
+
+      const bldFb = document.getElementById('bld-feedback');
+      if (bldFb && appState.builderScored) {
+        bldFb.className = 'feedback-box visible is-success';
+        bldFb.innerHTML = `<strong>Завдання конструктора виконано (+20 балів)!</strong> Ти можеш і далі експериментувати з текстом.`;
+      }
+
+      const detFb = document.getElementById('det-rewrite-feedback');
+      if (detFb && appState.detectiveRewriteDone) {
+        detFb.className = 'feedback-box visible is-success';
+        detFb.innerHTML = `<strong>Правку зараховано (+6 балів)!</strong> Спокійний і перевірений допис збережено.`;
+      }
+
+      const case2Fb = document.getElementById('fb-case2');
+      if (case2Fb && appState.detectiveMiniCaseDone) {
+        case2Fb.className = 'feedback-box visible is-success';
+        case2Fb.textContent = `Правильно! (+4 бали) Особиста думка («Я вважаю…») не є перевіреним фактом — їх потрібно чітко розрізняти.`;
+      }
+
+      updateDashboardHUD();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            appState = Object.assign({}, appState, saved);
+          }
+        } catch (err) {
+          // Start with fresh state if unavailable
+        }
+      }
+
+      renderAll();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
